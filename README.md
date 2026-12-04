@@ -19,11 +19,44 @@ A aplicação permite realizar partidas entre dois jogadores, com representaçã
 - Tratamento de movimentos não permitidos por meio de exceções personalizadas.
 - Separação entre a lógica do jogo, a interface gráfica e o controle das interações.
 
+
 ## Interface do jogo
 
 Algumas capturas de tela da aplicação em execução:
 
-\<table>   \<tr>     \<td align="center">       \<img src="images/tela_inicial.png" width="220" alt="Tela inicial do jogo"/>       \<br/>       Tela inicial     \</td>     \<td align="center">       \<img src="images/partida.png" width="220" alt="Partida de xadrez"/>       \<br/>       Partida em andamento     \</td>   \</tr>   \<tr>     \<td align="center">       \<img src="images/msg_erro.png" width="220" alt="Mensagem de erro"/>       \<br/>       Mensagem de erro     \</td>     \<td align="center">       \<img src="images/msg_reiniciar_jogo.png" width="220" alt="Mensagem para reiniciar o jogo"/>       \<br/>       Reiniciar jogo     \</td>   \</tr>   \<tr>     \<td colspan="2" align="center">       \<img src="images/msg_vencedor.png" width="220" alt="Mensagem de vencedor"/>       \<br/>       Mensagem de vencedor     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center">
+      <img src="images/tela_inicial.png" width="220" alt="Tela inicial do jogo">
+      <br>
+      Tela inicial
+    </td>
+    <td align="center">
+      <img src="images/partida.png" width="220" alt="Partida de xadrez">
+      <br>
+      Partida em andamento
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="images/msg_erro.png" width="220" alt="Mensagem de erro">
+      <br>
+      Mensagem de erro
+    </td>
+    <td align="center">
+      <img src="images/msg_reiniciar_jogo.png" width="220" alt="Mensagem de reinício">
+      <br>
+      Reiniciar jogo
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="images/msg_vencedor.png" width="220" alt="Mensagem de vencedor">
+      <br>
+      Mensagem de vencedor
+    </td>
+  </tr>
+</table>
 
 ## Como executar o projeto
 
